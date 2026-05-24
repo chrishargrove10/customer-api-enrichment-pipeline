@@ -41,12 +41,13 @@ This project shows how a basic customer dataset can be transformed into a more u
 2. Read the raw CSV with Python and pandas.
 3. Call a public ZIP code API for each customer ZIP code.
 4. Parse the JSON response.
-5. Add API-enriched location fields.
-6. Apply business segmentation rules.
-7. Save the enriched output as a processed CSV.
-8. Load the processed CSV into PostgreSQL.
-9. Run SQL queries for customer segmentation and analysis.
-10. Document the query results for portfolio review.
+5. Document the API request with a lightweight Postman collection.
+6. Add API-enriched location fields.
+7. Apply business segmentation rules.
+8. Save the enriched output as a processed CSV.
+9. Load the processed CSV into PostgreSQL.
+10. Run SQL queries for customer segmentation and analysis.
+11. Document the query results for portfolio review.
 
 ## Repository Structure
 
@@ -187,5 +188,6 @@ to analyze the enriched customer dataset.
 This project demonstrates practical API fluency in a customer-facing SaaS context. It shows the ability to retrieve external data, parse JSON, handle API errors, enrich customer records, apply business logic, and use SQL to turn the enriched dataset into account-level insights.
 
 The project is relevant to Solution Consultant, Solutions Engineer, Technical Customer Success Manager, Implementation Consultant, Product Operations, and product-facing technical roles.
+
 
 
