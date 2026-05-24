@@ -29,6 +29,7 @@ This project shows how a basic customer dataset can be transformed into a more u
 - requests
 - REST API
 - JSON
+- Postman
 - CSV processing
 - PostgreSQL
 - SQL
@@ -188,6 +189,7 @@ to analyze the enriched customer dataset.
 This project demonstrates practical API fluency in a customer-facing SaaS context. It shows the ability to retrieve external data, parse JSON, handle API errors, enrich customer records, apply business logic, and use SQL to turn the enriched dataset into account-level insights.
 
 The project is relevant to Solution Consultant, Solutions Engineer, Technical Customer Success Manager, Implementation Consultant, Product Operations, and product-facing technical roles.
+
 
 
 
