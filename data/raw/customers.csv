@@ -1,0 +1,11 @@
+customer_id,customer_name,city,state,zip,industry,arr,seats,customer_stage
+CUST-001,Northstar Health,San Diego,CA,92101,Healthcare,84000,120,Expansion
+CUST-002,Apex Logistics,Phoenix,AZ,85004,Logistics,61000,80,Implementation
+CUST-003,BrightPath Finance,Denver,CO,80202,Financial Services,97000,150,Expansion
+CUST-004,HarborPoint Retail,Seattle,WA,98101,Retail,54000,75,Onboarding
+CUST-005,SummitEd Learning,Austin,TX,78701,Education,72000,110,Expansion
+CUST-006,Clearwater Insurance,Tampa,FL,33602,Insurance,88000,130,Implementation
+CUST-007,MetroCare Clinics,Chicago,IL,60601,Healthcare,113000,180,Expansion
+CUST-008,Greenfield Manufacturing,Columbus,OH,43215,Manufacturing,69000,95,Onboarding
+CUST-009,Pacific CloudWorks,San Francisco,CA,94105,Technology,125000,210,Expansion
+CUST-010,CivicBridge Solutions,Raleigh,NC,27601,Government Technology,58000,85,Implementation
