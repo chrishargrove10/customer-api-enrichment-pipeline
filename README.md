@@ -52,23 +52,23 @@ This project shows how a basic customer dataset can be transformed into a more u
 
 ```text
 customer-api-enrichment-pipeline/
-+-- data/
-¦   +-- raw/
-¦   ¦   +-- customers.csv
-¦   +-- processed/
-¦       +-- enriched_customers.csv
-+-- docs/
-¦   +-- sql_analysis_summary.md
-+-- postman/
-+-- sql/
-¦   +-- create_enriched_customers_table.sql
-¦   +-- customer_segmentation_analysis.sql
-+-- src/
-¦   +-- check_setup.py
-¦   +-- fetch_zip_profile.py
-¦   +-- enrich_customers.py
-+-- README.md
-+-- requirements.txt
+|-- data/
+|   |-- raw/
+|   |   |-- customers.csv
+|   |-- processed/
+|       |-- enriched_customers.csv
+|-- docs/
+|   |-- sql_analysis_summary.md
+|-- postman/
+|-- sql/
+|   |-- create_enriched_customers_table.sql
+|   |-- customer_segmentation_analysis.sql
+|-- src/
+|   |-- check_setup.py
+|   |-- fetch_zip_profile.py
+|   |-- enrich_customers.py
+|-- README.md
+|-- requirements.txt
 ```
 
 Note: `data/processed/` is ignored by Git because it contains generated output that can be recreated by running the pipeline.
@@ -187,3 +187,4 @@ to analyze the enriched customer dataset.
 This project demonstrates practical API fluency in a customer-facing SaaS context. It shows the ability to retrieve external data, parse JSON, handle API errors, enrich customer records, apply business logic, and use SQL to turn the enriched dataset into account-level insights.
 
 The project is relevant to Solution Consultant, Solutions Engineer, Technical Customer Success Manager, Implementation Consultant, Product Operations, and product-facing technical roles.
+
