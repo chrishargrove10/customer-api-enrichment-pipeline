@@ -85,6 +85,7 @@ Note: `data/processed/` is ignored by Git because it contains generated output t
 | `sql/create_enriched_customers_table.sql` | Creates the PostgreSQL table |
 | `sql/customer_segmentation_analysis.sql` | Contains analysis queries |
 | `docs/sql_analysis_summary.md` | Summarizes SQL query results |
+| `postman/zip_api_collection.json` | Documents the ZIP API request for manual testing |
 
 ## Enriched Fields
 
@@ -189,6 +190,7 @@ to analyze the enriched customer dataset.
 This project demonstrates practical API fluency in a customer-facing SaaS context. It shows the ability to retrieve external data, parse JSON, handle API errors, enrich customer records, apply business logic, and use SQL to turn the enriched dataset into account-level insights.
 
 The project is relevant to Solution Consultant, Solutions Engineer, Technical Customer Success Manager, Implementation Consultant, Product Operations, and product-facing technical roles.
+
 
 
 
