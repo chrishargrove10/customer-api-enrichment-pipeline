@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": "SaaS Customer ZIP API Enrichment",
+    "description": "A lightweight Postman collection for testing the public ZIP code API used in the SaaS Customer API Enrichment Pipeline project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "https://api.zippopotam.us"
+    },
+    {
+      "key": "country_code",
+      "value": "us"
+    },
+    {
+      "key": "zip_code",
+      "value": "92101"
+    }
+  ],
+  "item": [
+    {
+      "name": "Get ZIP Profile by ZIP Code",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/{{country_code}}/{{zip_code}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "{{country_code}}",
+            "{{zip_code}}"
+          ]
+        },
+        "description": "Returns city, state, country, latitude, and longitude data for a ZIP code."
+      },
+      "response": []
+    }
+  ]
+}

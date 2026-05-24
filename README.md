@@ -188,3 +188,4 @@ This project demonstrates practical API fluency in a customer-facing SaaS contex
 
 The project is relevant to Solution Consultant, Solutions Engineer, Technical Customer Success Manager, Implementation Consultant, Product Operations, and product-facing technical roles.
 
+
